@@ -1,0 +1,5 @@
+version: "0.1.0"
+description: "Modern C++ wrapper around ESP-IDF nvs_flash"
+url: "https://github.com/dvd0bvb/BrilliantESPNvs"
+dependencies:
+  idf: ">=6.1"
